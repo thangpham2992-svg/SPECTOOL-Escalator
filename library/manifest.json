@@ -1,0 +1,465 @@
+[
+  {
+    "category": "Lan can",
+    "title": "S – Lan can kính",
+    "src": "library/catalogue_model_S.jpg",
+    "page": 5,
+    "key": "model",
+    "value": "S",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Lan can",
+    "title": "L – Kính có đèn dưới tay vịn",
+    "src": "library/catalogue_model_L.jpg",
+    "page": 5,
+    "key": "model",
+    "value": "L",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Lan can",
+    "title": "P – Lan can inox",
+    "src": "library/catalogue_model_P.jpg",
+    "page": 5,
+    "key": "model",
+    "value": "P",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Cảm biến",
+    "title": "Cảm biến không trụ 2D",
+    "src": "library/sensor_2d.jpeg",
+    "page": 6,
+    "key": "sensor",
+    "value": "2D"
+  },
+  {
+    "category": "Cảm biến",
+    "title": "Cảm biến không trụ 3D",
+    "src": "library/sensor_3d.jpeg",
+    "page": 6,
+    "key": "sensor",
+    "value": "3D"
+  },
+  {
+    "category": "Cảm biến",
+    "title": "Cảm biến có trụ",
+    "src": "library/sensor_post.jpeg",
+    "page": 6,
+    "key": "sensor",
+    "value": "Post"
+  },
+  {
+    "category": "Chiếu sáng",
+    "title": "Đèn dưới tay vịn (Model L)",
+    "src": "library/under_handrail.jpeg",
+    "page": 7,
+    "key": "model",
+    "value": "L"
+  },
+  {
+    "category": "Chiếu sáng",
+    "title": "Đèn chân lan can",
+    "src": "library/skirt_light.jpeg",
+    "page": 7,
+    "key": "feature:SKIRTL",
+    "value": "Yes"
+  },
+  {
+    "category": "Chiếu sáng",
+    "title": "Đèn lược",
+    "src": "library/comb_light.jpeg",
+    "page": 7,
+    "key": "feature:COMBL",
+    "value": "Yes"
+  },
+  {
+    "category": "Chiếu sáng",
+    "title": "Đèn viền bậc",
+    "src": "library/step_light.jpeg",
+    "page": 7,
+    "key": "feature:STEPL",
+    "value": "Yes"
+  },
+  {
+    "category": "Bậc và lược",
+    "title": "Viền bậc nhô hai bên",
+    "src": "library/tiered.jpeg",
+    "page": 8,
+    "key": "",
+    "value": ""
+  },
+  {
+    "category": "Bậc và lược",
+    "title": "Rãnh chống trượt",
+    "src": "library/anti_slip.jpeg",
+    "page": 8,
+    "key": "",
+    "value": ""
+  },
+  {
+    "category": "Bậc và lược",
+    "title": "Viền vàng bậc (minh họa chung)",
+    "src": "library/demarc.png",
+    "page": 8,
+    "key": "",
+    "value": ""
+  },
+  {
+    "category": "Bậc và lược",
+    "title": "Lược nhựa vàng",
+    "src": "library/comb_resin.jpeg",
+    "page": 9,
+    "key": "comb",
+    "value": "Resin"
+  },
+  {
+    "category": "Bậc và lược",
+    "title": "Lược nhôm",
+    "src": "library/comb_aluminum.jpeg",
+    "page": 9,
+    "key": "comb",
+    "value": "Aluminum"
+  },
+  {
+    "category": "Hoàn thiện",
+    "title": "Skirt guard sơn ma sát thấp",
+    "src": "library/skirt_paint.jpeg",
+    "page": 9,
+    "key": "skirt",
+    "value": "Paint"
+  },
+  {
+    "category": "Hoàn thiện",
+    "title": "Skirt guard inox HL",
+    "src": "library/skirt_hl.jpeg",
+    "page": 9,
+    "key": "skirt",
+    "value": "SUS-HL"
+  },
+  {
+    "category": "Hoàn thiện",
+    "title": "Chổi quét skirt brush",
+    "src": "library/brush.jpeg",
+    "page": 9,
+    "key": "brush",
+    "value": "Yes"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "Bộ khử khuẩn tay vịn UV",
+    "src": "library/uv.jpeg",
+    "page": 10,
+    "key": "feature:UV",
+    "value": "Yes"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "Tay vịn PU kháng khuẩn (logo tính năng)",
+    "src": "library/antibacterial.png",
+    "page": 10,
+    "key": "",
+    "value": ""
+  },
+  {
+    "category": "Hiển thị",
+    "title": "Hiển thị lỗi tại bảng vận hành",
+    "src": "library/fault.jpeg",
+    "page": 11,
+    "key": "fault",
+    "value": "Both"
+  },
+  {
+    "category": "Hiển thị",
+    "title": "Chỉ hướng outer deck",
+    "src": "library/outer.jpeg",
+    "page": 12,
+    "key": "direction",
+    "value": "Outer"
+  },
+  {
+    "category": "Hiển thị",
+    "title": "Chỉ hướng inner deck",
+    "src": "library/inner.jpeg",
+    "page": 12,
+    "key": "direction",
+    "value": "Inner"
+  },
+  {
+    "category": "Hiển thị",
+    "title": "Chỉ hướng trên trụ cảm biến",
+    "src": "library/post.jpeg",
+    "page": 6,
+    "key": "direction",
+    "value": "Post"
+  },
+  {
+    "category": "Hiển thị",
+    "title": "Biển tên tầng trên mặt sàn",
+    "src": "library/floor_name.jpeg",
+    "page": 11,
+    "key": "",
+    "value": ""
+  },
+  {
+    "category": "Vận hành",
+    "title": "Khóa chuyển đổi tốc độ",
+    "src": "library/speed_key.jpeg",
+    "page": 7,
+    "key": "variable",
+    "value": "Key"
+  },
+  {
+    "category": "Hoàn thiện",
+    "title": "Viền bậc sơn vàng",
+    "src": "library/catalogue_paint_demarc.jpg",
+    "page": 5,
+    "key": "demarc",
+    "value": "Paint",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Hoàn thiện",
+    "title": "Viền bậc nhựa vàng",
+    "src": "library/catalogue_resin_demarc.jpg",
+    "page": 5,
+    "key": "demarc",
+    "value": "Resin",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Hoàn thiện",
+    "title": "Deck board inox sọc nhuyễn",
+    "src": "library/catalogue_deck.jpg",
+    "page": 5,
+    "key": "",
+    "value": "",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Hoàn thiện",
+    "title": "Mặt sàn rãnh sơn đen, không khắc logo",
+    "src": "library/catalogue_floor_no_logo.jpg",
+    "page": 5,
+    "key": "etch",
+    "value": "No",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Hoàn thiện",
+    "title": "Mặt sàn có khắc tên tầng (tham khảo)",
+    "src": "library/catalogue_floor_name.jpg",
+    "page": 5,
+    "key": "",
+    "value": "",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "Cao su đen · 0001",
+    "src": "library/catalogue_handrail_0001.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "0001",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU kháng khuẩn đỏ · 9003",
+    "src": "library/catalogue_handrail_9003.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "9003",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU đỏ · 5003 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_9003.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "5003",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU kháng khuẩn đỏ son · 9002",
+    "src": "library/catalogue_handrail_9002.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "9002",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU đỏ son · 5002 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_9002.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "5002",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU kháng khuẩn vàng · 9004",
+    "src": "library/catalogue_handrail_9004.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "9004",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU vàng · 5004 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_9004.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "5004",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU kháng khuẩn xanh lá · 9005",
+    "src": "library/catalogue_handrail_9005.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "9005",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU xanh lá · 5005 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_9005.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "5005",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU kháng khuẩn xanh dương · 9006",
+    "src": "library/catalogue_handrail_9006.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "9006",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU xanh dương · 5006 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_9006.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "5006",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU kháng khuẩn xám nhạt · 9007",
+    "src": "library/catalogue_handrail_9007.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "9007",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU xám nhạt · 5007 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_9007.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "5007",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU kháng khuẩn xám ấm · 9010",
+    "src": "library/catalogue_handrail_9010.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "9010",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU xám ấm · 5010 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_9010.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "5010",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU kháng khuẩn nâu · 9008",
+    "src": "library/catalogue_handrail_9008.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "9008",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU nâu · 5008 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_9008.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "5008",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU kháng khuẩn đen nhẹ · 9009",
+    "src": "library/catalogue_handrail_9009.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "9009",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU đen nhẹ · 5009 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_9009.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "5009",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU kháng khuẩn đen · 9001",
+    "src": "library/catalogue_handrail_9001.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "9001",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU đen · 5001 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_9001.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "5001",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "Cao su outdoor đen · 0301 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_0001.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "0301",
+    "source": "Catalogue Series u · trang in 7–8"
+  },
+  {
+    "category": "Tay vịn",
+    "title": "PU outdoor đen · 5301 (tham chiếu màu)",
+    "src": "library/catalogue_handrail_9001.jpg",
+    "page": 5,
+    "key": "handrail",
+    "value": "5301",
+    "source": "Catalogue Series u · trang in 7–8"
+  }
+]

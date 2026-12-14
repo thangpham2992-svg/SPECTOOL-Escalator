@@ -1,0 +1,47 @@
+# ESC SpecTool — Series u
+
+**Version:** v0.20-beta (GitHub-ready package) · Internal use only.
+
+WebApp lập đặc tính kỹ thuật thang cuốn, dựa trên V20. Chạy tĩnh, không cần npm, Node.js, CDN hoặc build.
+
+## Chạy offline
+
+Giữ nguyên cấu trúc thư mục. Mở `index.html` bằng Chrome hoặc Edge. Thư mục `library/` phải nằm cùng cấp với `index.html`. Nút Nạp mẫu sử dụng dự án minh họa, không dùng tên dự án thực tế.
+
+## Đưa lên GitHub
+
+1. Tạo repository **Private**, ví dụ `esc-spectool`, trong tài khoản/tổ chức đã được công ty cho phép.
+2. Giải nén ZIP. Upload toàn bộ nội dung bên trong (không upload nguyên ZIP); `index.html` và `library/` nằm tại root của repository. Dùng Git nếu giao diện upload không giữ cấu trúc thư mục hoặc file ẩn.
+3. Commit với thông điệp `Initial ESC SpecTool v0.20-beta`. Có thể tạo tag `v0.20-beta`.
+4. Không đưa file Excel/PDF nguồn, JSON dự án thực tế, tài khoản, mật khẩu hoặc token vào repository. `.gitignore` hỗ trợ loại bỏ các file này, nhưng không bảo vệ file đã commit hoặc upload thủ công.
+
+## Triển khai thử nghiệm (chỉ khi được phê duyệt)
+
+Webapp không cần build. Thư mục xuất bản tĩnh là thư mục chứa `index.html` và `library/`. Không tự bật GitHub Pages hoặc triển khai public. Nếu dùng Cloudflare Pages, kết nối private repo và chọn cấu hình web tĩnh (không build; output là root). Thiết lập xác thực và kiểm tra mọi URL triển khai, kể cả URL mặc định, preview và tài nguyên ảnh, trước khi cấp quyền truy cập. Nếu chưa bảo vệ được toàn bộ đường dẫn, không phát hành online.
+
+## Bảo mật và quyền sử dụng
+
+- Đây là bản beta phục vụ lưu trữ private/offline, **không phải bản online đã được bảo mật**.
+- Rule Engine, database và ảnh được gửi về trình duyệt; người có quyền truy cập có thể xem/sao chép bằng DevTools. Private repo không bảo vệ frontend đã triển khai.
+- Một số ảnh và rule có nguồn từ tài liệu nội bộ của hãng. Chỉ upload khi chính sách công ty cho phép lưu trữ trên GitHub; không cấp quyền cho người ngoài. Không cấp giấy phép mã nguồn mở cho tài sản của hãng.
+- Muốn bảo vệ rule/database khi online, cần tách backend (ví dụ Workers), xác thực và phân quyền server-side; chưa thực hiện trong gói này.
+- Kết quả kích thước, phản lực và cấu hình đặc biệt cần xác nhận theo hồ sơ kỹ thuật nhà máy trước khi sử dụng chính thức.
+
+## Cấu trúc
+
+```text
+index.html          # UI, database, engine, export
+library/            # ảnh option và manifest
+README.md           # hướng dẫn sử dụng/triển khai
+CHANGELOG.md        # lịch sử phiên bản
+.gitignore          # loại trừ file nguồn/dữ liệu dự án
+.gitattributes      # chuẩn hóa kết thúc dòng
+```
+
+## Kiểm tra trước release
+
+Kiểm tra đủ Type/góc nghiêng/HE/FC/trụ giữa, dữ liệu JSON, option, Excel tiếng Việt/song ngữ, PDF và mobile; đối chiếu bản vẽ nhà máy với phản lực đặc biệt. Gói này không thay đổi engine hoặc export V19.
+
+## V20: Kích thước ô chờ
+- Đơn: W1 + 100 mm. Song song: W1 + W1 bên cạnh + 100 mm. So le: W1 + W1 bên cạnh + 150 mm. Mặc định thang bên cạnh cùng loại; có thể chọn khác loại. Đây là tổng bề rộng ô chờ cho một cặp, không nhân theo số lượng thang.
+- Mã Model giữ mã chính thức Sales Manual (ví dụ U1JSE (S1000)), in đậm trong giao diện và bản xuất.
