@@ -1,3 +1,9 @@
+## V33 — PDF print colors / clean header and footer
+
+- Preserve dark-blue elevator headings, pale-blue section headings and bilingual text colors in print, even with Background graphics disabled in current Chromium.
+- Empty all six CSS page margin boxes to suppress automatic browser date, title, URL and page numbers (Chromium 131+). A3 landscape, 10 mm margins unchanged. Older browsers: disable Headers and footers and enable Background graphics in the print dialog if needed.
+- No changes to XLSX, calculations, logos, material or TI rules.
+
 ## V32 — Centered manufacturer logo / feature abbreviations
 
 - XLSX: use Calibri 12 digit-width geometry to center maker logo under manufacturer text; HTML/PDF preview uses a block-centered logo.
