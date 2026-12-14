@@ -1,3 +1,28 @@
+## V26 – Pit export rows
+- Dòng 38: Kích thước hố thang cuốn Rộng × Dài × Sâu (mm), theo cấu hình từng cột.
+- Dòng 39: Loại Pit (Có/Không), gộp A:B, không có đơn vị.
+- Không pit: không xuất kích thước giả; giữ cảnh báo xác nhận layout.
+
+## V25 – Direction, fixed beam gap, bold technical codes
+- Cố định MM = TG + 100 mm; bỏ input gap.
+- Chiều chạy Auto: số lượng chẵn hai chiều, lẻ một chiều lên; cho phép chọn Lên/Xuống.
+- Bold mã tính năng, mã vật liệu, ký hiệu kích thước trong Excel/PDF.
+
+## V24 – Pit dimensions
+- Có pit / Non-pit; gộp kích thước Rộng × Dài × Sâu.
+- F15/F27: sâu 1100 mm; dài TK + 2100 + 50 mm, theo TK thực tế.
+- Non-pit cần xác nhận layout; giữ chiều rộng ô chờ riêng khi có Non-pit.
+
+## V23 – Excel Calculate reactions
+- Phản lực theo F24, E33:E38, B41:B43 của ESC U SERIES CALCULATE(1).xlsx. E38 = B26 = TG + 100, khác nhãn TG + 250.
+- Bỏ cảnh báo phản lực chung cho FC1150 và TJ/TK điều chỉnh; giữ kiểm tra cấu hình FC/trụ/TI.
+- Không báo thiếu dữ liệu phản lực khi không xuất chi tiết; vẫn kiểm tra bố trí trụ và LA/LB sai nếu đã nhập.
+- Giữ nhập phản lực theo bản vẽ tùy chọn; 35° có trụ giữa chưa có công thức Excel.
+
+## V22 – Check Spec popup
+- Compact check dialog; per-column jump, error focus and hidden-field reveal.
+- Export checks use the same current validation; no change to ESC technical rules.
+
 # Changelog
 
 ## v0.21-beta

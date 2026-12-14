@@ -1,8 +1,8 @@
 # ESC SpecTool — Series u
 
-**Version:** v0.21-beta (GitHub-ready package) · Internal use only.
+**Version:** v0.26-beta (GitHub-ready package) · Internal use only.
 
-WebApp lập đặc tính kỹ thuật thang cuốn, dựa trên V21. Chạy tĩnh, không cần npm, Node.js, CDN hoặc build.
+WebApp lập đặc tính kỹ thuật thang cuốn, dựa trên V25. Chạy tĩnh, không cần npm, Node.js, CDN hoặc build.
 
 ## Chạy offline
 
@@ -12,7 +12,7 @@ Giữ nguyên cấu trúc thư mục. Mở `index.html` bằng Chrome hoặc Edg
 
 1. Tạo repository **Private**, ví dụ `esc-spectool`, trong tài khoản/tổ chức đã được công ty cho phép.
 2. Giải nén ZIP. Upload toàn bộ nội dung bên trong (không upload nguyên ZIP); `index.html` và `library/` nằm tại root của repository. Dùng Git nếu giao diện upload không giữ cấu trúc thư mục hoặc file ẩn.
-3. Commit với thông điệp `Initial ESC SpecTool v0.21-beta`. Có thể tạo tag `v0.21-beta`.
+3. Commit với thông điệp `Initial ESC SpecTool v0.26-beta`. Có thể tạo tag `v0.26-beta`.
 4. Không đưa file Excel/PDF nguồn, JSON dự án thực tế, tài khoản, mật khẩu hoặc token vào repository. `.gitignore` hỗ trợ loại bỏ các file này, nhưng không bảo vệ file đã commit hoặc upload thủ công.
 
 ## Triển khai thử nghiệm (chỉ khi được phê duyệt)
@@ -50,3 +50,17 @@ Kiểm tra đủ Type/góc nghiêng/HE/FC/trụ giữa, dữ liệu JSON, option
 
 - Copy Spec: chọn cột nguồn/đích bất kỳ; giữ tên thang, tòa nhà, cụm và số T/I.
 - Bao che mặc định Nhập khẩu khi tạo mới/thêm cột; giữ dữ liệu bao che đã lưu khi nạp JSON.
+
+
+### V23 – Nguồn phản lực
+Tự tính theo Excel Calculate. Công thức dùng TG + 100 mm như E38=B26, khác khoảng cách gối đỡ TG + 250 mm trên catalogue. Kết quả dùng cho dự toán/spec; đối chiếu bản vẽ nhà máy trước thiết kế kết cấu. Khi xuất chi tiết, 30° có trụ giữa cần LA thực tế, 35° có trụ giữa cần số liệu bản vẽ. Không xuất phản lực nếu không bật Thông số chi tiết.
+
+## Hố Pit (V24)
+- Mặc định Có pit; chiều rộng theo bố trí, chiều dài = TK thực tế + 2100 + 50 mm, sâu 1100 mm theo F15/F27 của Excel Calculate.
+- Non-pit không xuất kích thước pit; cần xác nhận layout.
+- JSON phiên bản cũ chưa có pitMode sẽ dùng Có pit và chiều sâu theo Calculate, không dùng chiều sâu nhập tay cũ.
+
+## V25
+- MM = TG + 100 cố định; JSON cũ không còn áp dụng gap tùy chỉnh.
+- Tầng phục vụ: nhập tầng dưới - tầng trên; chiều chạy Auto theo số lượng (chẵn: hai chiều, lẻ: lên), có thể chọn Lên/Xuống.
+- Bôi đậm mã tính năng, vật liệu và ký hiệu kỹ thuật trong bản xuất.
