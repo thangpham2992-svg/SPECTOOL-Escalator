@@ -1,8 +1,8 @@
 # ESC SpecTool — Series u
 
-**Version:** v0.26-beta (GitHub-ready package) · Internal use only.
+**Version:** v0.27-beta (GitHub-ready package) · Internal use only.
 
-WebApp lập đặc tính kỹ thuật thang cuốn, dựa trên V25. Chạy tĩnh, không cần npm, Node.js, CDN hoặc build.
+WebApp lập đặc tính kỹ thuật thang cuốn, dựa trên V26. Chạy tĩnh, không cần npm, Node.js, CDN hoặc build.
 
 ## Chạy offline
 
@@ -12,7 +12,7 @@ Giữ nguyên cấu trúc thư mục. Mở `index.html` bằng Chrome hoặc Edg
 
 1. Tạo repository **Private**, ví dụ `esc-spectool`, trong tài khoản/tổ chức đã được công ty cho phép.
 2. Giải nén ZIP. Upload toàn bộ nội dung bên trong (không upload nguyên ZIP); `index.html` và `library/` nằm tại root của repository. Dùng Git nếu giao diện upload không giữ cấu trúc thư mục hoặc file ẩn.
-3. Commit với thông điệp `Initial ESC SpecTool v0.26-beta`. Có thể tạo tag `v0.26-beta`.
+3. Commit với thông điệp `Initial ESC SpecTool v0.27-beta`. Có thể tạo tag `v0.27-beta`.
 4. Không đưa file Excel/PDF nguồn, JSON dự án thực tế, tài khoản, mật khẩu hoặc token vào repository. `.gitignore` hỗ trợ loại bỏ các file này, nhưng không bảo vệ file đã commit hoặc upload thủ công.
 
 ## Triển khai thử nghiệm (chỉ khi được phê duyệt)

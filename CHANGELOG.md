@@ -1,3 +1,8 @@
+## V27 – Calculate TJ/TK ranges
+- Tra Database!Y2:AI27 theo Type, HE, góc và bậc ngang; Top và Bottom tra độc lập.
+- MM = TG + 100; extend TJ tối đa trước, phần còn lại chuyển TK. Shorten TK theo range, chỉ viền nhựa; không shorten TJ.
+- Cảnh báo riêng nếu vượt giới hạn chung Rev.G 4800/4400; chặn ngoài range Calculate.
+
 ## V26 – Pit export rows
 - Dòng 38: Kích thước hố thang cuốn Rộng × Dài × Sâu (mm), theo cấu hình từng cột.
 - Dòng 39: Loại Pit (Có/Không), gộp A:B, không có đơn vị.
