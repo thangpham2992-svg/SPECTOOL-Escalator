@@ -1,3 +1,34 @@
+## V32 — Centered manufacturer logo / feature abbreviations
+
+- XLSX: use Calibri 12 digit-width geometry to center maker logo under manufacturer text; HTML/PDF preview uses a block-centered logo.
+- Preserve documented feature abbreviations in Vietnamese and bilingual exports; ESS, BLS and selected ESD included. Additional standard features export when explicitly selected; default unchanged.
+- No changes to V31 calculation, materials or TI rules.
+
+# V31 – SUS304 / Technical Inquiry
+
+- Tick SUS304 theo từng cột; mặc định bỏ tick (SUS Default).
+- Chuyển vật liệu inox sọc nhuyễn sang SUS304; giữ nguyên các vật liệu khác, không đổi nguồn bao che do khách hàng cung cấp.
+- Tự thêm `TI for SUS304` vào T/I no., giữ các TI khác. Check Spec cảnh báo cần xác nhận nhà máy và nguồn cung bao che nhập khẩu.
+- Không thay đổi engine kích thước và phản lực.
+
+# V30 – Dry contact for CSB
+
+- Thêm option CSB, mặc định không chọn, hiển thị trong bảng tính năng.
+- Khi chọn: thêm TI for drycontact CSB vào T/I no., giữ TI khác; cảnh báo TI không chặn export.
+- Không chọn ở mọi cột: không xuất dòng option.
+
+# V29 – Double truss / Technical Inquiry
+
+- FC1150, TG vượt giới hạn, không trụ giữa, không Outdoor: hiện lựa chọn Double truss.
+- Áp dụng: T/I no. = Double truss – T/I (giữ số TI đã nhập); xuất dòng Double truss ngay sau FC. Đây là cấu hình đề xuất, cần xác nhận nhà máy.
+- Không áp dụng: chặn xuất nếu chưa chọn trụ giữa. Khi cấu hình không còn thuộc điều kiện, tự bỏ Double truss.
+- Không thay đổi giới hạn Extend/Shorten, mặc định 35°, công thức pit.
+
+## V28 – Default 35°
+- Mặc định góc nghiêng 35°, 2 bậc ngang khi tạo mới.
+- Giữ nguyên dữ liệu đã lưu và cơ chế sao chép cột.
+- Không thay đổi rule tính toán hoặc export.
+
 ## V27 – Calculate TJ/TK ranges
 - Tra Database!Y2:AI27 theo Type, HE, góc và bậc ngang; Top và Bottom tra độc lập.
 - MM = TG + 100; extend TJ tối đa trước, phần còn lại chuyển TK. Shorten TK theo range, chỉ viền nhựa; không shorten TJ.

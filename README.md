@@ -1,8 +1,36 @@
+## V32 — Centered manufacturer logo / feature abbreviations
+
+- XLSX: use Calibri 12 digit-width geometry to center maker logo under manufacturer text; HTML/PDF preview uses a block-centered logo.
+- Preserve documented feature abbreviations in Vietnamese and bilingual exports; ESS, BLS and selected ESD included. Additional standard features export when explicitly selected; default unchanged.
+- No changes to V31 calculation, materials or TI rules.
+
+# V31 – SUS304 / Technical Inquiry
+
+- Tick SUS304 theo từng cột; mặc định bỏ tick (SUS Default).
+- Chuyển vật liệu inox sọc nhuyễn sang SUS304; giữ nguyên các vật liệu khác, không đổi nguồn bao che do khách hàng cung cấp.
+- Tự thêm `TI for SUS304` vào T/I no., giữ các TI khác. Check Spec cảnh báo cần xác nhận nhà máy và nguồn cung bao che nhập khẩu.
+- Không thay đổi engine kích thước và phản lực.
+
+# V30 – Dry contact for CSB
+
+- Thêm option CSB, mặc định không chọn, hiển thị trong bảng tính năng.
+- Khi chọn: thêm TI for drycontact CSB vào T/I no., giữ TI khác; cảnh báo TI không chặn export.
+- Không chọn ở mọi cột: không xuất dòng option.
+
+# V29 – Double truss / Technical Inquiry
+
+- FC1150, TG vượt giới hạn, không trụ giữa, không Outdoor: hiện lựa chọn Double truss.
+- Áp dụng: T/I no. = Double truss – T/I (giữ số TI đã nhập); xuất dòng Double truss ngay sau FC. Đây là cấu hình đề xuất, cần xác nhận nhà máy.
+- Không áp dụng: chặn xuất nếu chưa chọn trụ giữa. Khi cấu hình không còn thuộc điều kiện, tự bỏ Double truss.
+- Không thay đổi giới hạn Extend/Shorten, mặc định 35°, công thức pit.
+
 # ESC SpecTool — Series u
 
-**Version:** v0.27-beta (GitHub-ready package) · Internal use only.
+**Version:** v0.31-beta (GitHub-ready package) · Internal use only.
 
-WebApp lập đặc tính kỹ thuật thang cuốn, dựa trên V26. Chạy tĩnh, không cần npm, Node.js, CDN hoặc build.
+WebApp lập đặc tính kỹ thuật thang cuốn, dựa trên V27. Chạy tĩnh, không cần npm, Node.js, CDN hoặc build.
+
+Mặc định dự án mới: góc nghiêng 35°, 2 bậc ngang. Các cấu hình đã lưu giữ nguyên lựa chọn.
 
 ## Chạy offline
 
@@ -12,7 +40,7 @@ Giữ nguyên cấu trúc thư mục. Mở `index.html` bằng Chrome hoặc Edg
 
 1. Tạo repository **Private**, ví dụ `esc-spectool`, trong tài khoản/tổ chức đã được công ty cho phép.
 2. Giải nén ZIP. Upload toàn bộ nội dung bên trong (không upload nguyên ZIP); `index.html` và `library/` nằm tại root của repository. Dùng Git nếu giao diện upload không giữ cấu trúc thư mục hoặc file ẩn.
-3. Commit với thông điệp `Initial ESC SpecTool v0.27-beta`. Có thể tạo tag `v0.27-beta`.
+3. Commit với thông điệp `Initial ESC SpecTool v0.31-beta`. Có thể tạo tag `v0.31-beta`.
 4. Không đưa file Excel/PDF nguồn, JSON dự án thực tế, tài khoản, mật khẩu hoặc token vào repository. `.gitignore` hỗ trợ loại bỏ các file này, nhưng không bảo vệ file đã commit hoặc upload thủ công.
 
 ## Triển khai thử nghiệm (chỉ khi được phê duyệt)
