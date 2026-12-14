@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.21-beta
+
+- Thêm Copy Spec giữa hai cột bất kỳ.
+- Bao che mặc định Nhập khẩu.
+
 ## v0.20-beta
 - Gọn bảng nhập: chiều rộng bậc thang thay cho Type, mã Model in đậm.
 - Tính và xuất tổng bề rộng ô chờ theo bố trí đơn/song song/so le; hỗ trợ cặp khác loại.

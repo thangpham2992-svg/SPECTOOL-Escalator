@@ -1,8 +1,8 @@
 # ESC SpecTool — Series u
 
-**Version:** v0.20-beta (GitHub-ready package) · Internal use only.
+**Version:** v0.21-beta (GitHub-ready package) · Internal use only.
 
-WebApp lập đặc tính kỹ thuật thang cuốn, dựa trên V20. Chạy tĩnh, không cần npm, Node.js, CDN hoặc build.
+WebApp lập đặc tính kỹ thuật thang cuốn, dựa trên V21. Chạy tĩnh, không cần npm, Node.js, CDN hoặc build.
 
 ## Chạy offline
 
@@ -12,7 +12,7 @@ Giữ nguyên cấu trúc thư mục. Mở `index.html` bằng Chrome hoặc Edg
 
 1. Tạo repository **Private**, ví dụ `esc-spectool`, trong tài khoản/tổ chức đã được công ty cho phép.
 2. Giải nén ZIP. Upload toàn bộ nội dung bên trong (không upload nguyên ZIP); `index.html` và `library/` nằm tại root của repository. Dùng Git nếu giao diện upload không giữ cấu trúc thư mục hoặc file ẩn.
-3. Commit với thông điệp `Initial ESC SpecTool v0.20-beta`. Có thể tạo tag `v0.20-beta`.
+3. Commit với thông điệp `Initial ESC SpecTool v0.21-beta`. Có thể tạo tag `v0.21-beta`.
 4. Không đưa file Excel/PDF nguồn, JSON dự án thực tế, tài khoản, mật khẩu hoặc token vào repository. `.gitignore` hỗ trợ loại bỏ các file này, nhưng không bảo vệ file đã commit hoặc upload thủ công.
 
 ## Triển khai thử nghiệm (chỉ khi được phê duyệt)
@@ -45,3 +45,8 @@ Kiểm tra đủ Type/góc nghiêng/HE/FC/trụ giữa, dữ liệu JSON, option
 ## V20: Kích thước ô chờ
 - Đơn: W1 + 100 mm. Song song: W1 + W1 bên cạnh + 100 mm. So le: W1 + W1 bên cạnh + 150 mm. Mặc định thang bên cạnh cùng loại; có thể chọn khác loại. Đây là tổng bề rộng ô chờ cho một cặp, không nhân theo số lượng thang.
 - Mã Model giữ mã chính thức Sales Manual (ví dụ U1JSE (S1000)), in đậm trong giao diện và bản xuất.
+
+## V21: Copy Spec và bao che
+
+- Copy Spec: chọn cột nguồn/đích bất kỳ; giữ tên thang, tòa nhà, cụm và số T/I.
+- Bao che mặc định Nhập khẩu khi tạo mới/thêm cột; giữ dữ liệu bao che đã lưu khi nạp JSON.
