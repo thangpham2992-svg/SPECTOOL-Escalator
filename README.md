@@ -1,3 +1,15 @@
+## V35 — 1000 mm balustrade / Polyurethane handrail
+
+- Default for new and VN Default configurations: 1000 mm rectangular glass balustrade (8 mm nominal inclined glass; Sales Manual Table 7-2 also lists 10 mm newel) and black Polyurethane No. 5001. Outdoor defaults to black No. 5301 according to Sales Manual colour table.
+- Horizontal steps: default 2; VN Default selects 3 when HE > 6000 mm. Reject 1.5 steps and require 3 above 6000 mm. At exactly 6000 mm, accept 2 or 3 (consistent with the existing EN check; Table 7-2 uses strict < and >). Preserve prior JSON selections and flag invalid values. The 35° rise limit remains 6000 mm.
+- Per-column blocking checks regardless of selected Code: 1000 mm balustrade, valid environment-specific polyurethane handrail code (including antibacterial PU indoor/semi-outdoor). Retain previous JSON selections so invalid legacy values are explicitly flagged.
+- This is the requested Series u configuration rule referencing Table 7-2, not a claim that TCVN 6397-1:2020 universally prohibits 900 mm or rubber. No declaration of full EN115 compliance. Existing Outdoor/EN restrictions remain.
+
+## V34 — Manufacturer name / pit rough-opening note
+
+- Manufacturer: MITSUBISHI ELECTRIC in all exports.
+- Add the requested rough-opening note under the pit dimensions label in the same cell; English translation in bilingual mode. Preserve dimensions, units and all other calculation and print rules.
+
 ## V33 — PDF print colors / clean header and footer
 
 - Preserve dark-blue elevator headings, pale-blue section headings and bilingual text colors in print, even with Background graphics disabled in current Chromium.
